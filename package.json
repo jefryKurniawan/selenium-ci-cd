@@ -1,0 +1,31 @@
+{
+  "name": "seleniumCICD",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha src/tests/*.test.js --timeout 40000",
+    "test:ci": "mocha src/tests/*.test.js --timeout 60000 --reporter mochawesome",
+    "start": "node src/tests/runTests.js",
+    "lint": "eslint src/",
+    "setup": "mkdir -p reports screenshots src/{pages,tests,utils,data}"
+  },
+  "keywords": [
+    "selenium",
+    "webdriver",
+    "javascript",
+    "ci-cd",
+    "portfolio"
+  ],
+  "author": "Jefry Kurniawan",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "selenium-webdriver": "^4.35.0"
+  },
+  "devDependencies": {
+    "chai": "^5.3.3",
+    "mocha": "^11.7.2",
+    "mochawesome": "^7.1.3"
+  }
+}
